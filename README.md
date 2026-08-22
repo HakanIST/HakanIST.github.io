@@ -32,4 +32,16 @@ eklemek yeterlidir.
 python3 -m http.server 8080
 ```
 
+## Üst projelere katkılar
+
+Sayfada listelenen, birleştirilmiş pull request'ler:
+
+- [twinkle #2388](https://github.com/wikimedia-gadgets/twinkle/pull/2388) — Parsoid bölüm sarmalayıcı uyumluluğu
+- [apps-android-wikipedia #6631](https://github.com/wikimedia/apps-android-wikipedia/pull/6631) — iç içe `display:none` span işleme hatası
+- [wikipedia-ios #5842](https://github.com/wikimedia/wikipedia-ios/pull/5842) — Alemannisch dilinin Arnavutça olarak etiketlenmesi
+- [wikiwho_api #25](https://github.com/wikimedia/wikiwho_api/pull/25) — bz2 döküm biçimi desteği
+- [scholia #2788](https://github.com/WDscholia/scholia/pull/2788), [#2789](https://github.com/WDscholia/scholia/pull/2789) — bağlantı havuzu iyileştirmeleri
+
+Profildeki Wikimedia/PHP çatalları bu katkılar için tutulmaktadır.
+
 MIT Lisansı.

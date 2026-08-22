@@ -67,11 +67,26 @@
   .baglar { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; }
   .baglar a { color: var(--vurgu-acik); text-decoration: none; font-weight: 550; }
   .baglar a:hover { text-decoration: underline; }
+  .katki { list-style: none; margin: 0; padding: 0; }
+  .katki li {
+    display: flex; gap: 12px; align-items: baseline; padding: 9px 0;
+    border-bottom: 1px solid var(--cizgi); font-size: 14.5px;
+  }
+  .katki li:last-child { border-bottom: 0; }
+  .katki .depo {
+    font-size: 12.5px; color: var(--murekkep-3); flex: none; width: 150px;
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+  }
+  .katki a { color: inherit; text-decoration: none; }
+  .katki a:hover { color: var(--vurgu-acik); text-decoration: underline; }
   .not {
-    margin-top: 26px; font-size: 13.5px; color: var(--murekkep-3);
-    border-top: 1px solid var(--cizgi); padding-top: 16px;
+    margin-top: 18px; font-size: 13.5px; color: var(--murekkep-3);
   }
   .not a { color: var(--vurgu-acik); }
+  @media (max-width: 560px) {
+    .katki li { flex-direction: column; gap: 2px; }
+    .katki .depo { width: auto; }
+  }
   h2 + .kart { margin-top: 0; }
   h2.ikinci { margin-top: 34px; }
   footer {
@@ -172,9 +187,23 @@
     </div>
   </div>
 
+  <h2 class="ikinci">Üst projelere katkılar</h2>
+
+  <div class="kart">
+    <ul class="katki">
+      <li><span class="depo">twinkle</span><a href="https://github.com/wikimedia-gadgets/twinkle/pull/2388" rel="noopener">Fix Parsoid section wrapper compatibility</a></li>
+      <li><span class="depo">apps-android-wikipedia</span><a href="https://github.com/wikimedia/apps-android-wikipedia/pull/6631" rel="noopener">Fix nested display:none span handling in CustomHtmlParser</a></li>
+      <li><span class="depo">wikipedia-ios</span><a href="https://github.com/wikimedia/wikipedia-ios/pull/5842" rel="noopener">Fix Alemannisch incorrectly labeled as Albanian in Locale lookup</a></li>
+      <li><span class="depo">wikiwho_api</span><a href="https://github.com/wikimedia/wikiwho_api/pull/25" rel="noopener">Support bz2 dump format (MediaWiki Content File Exports)</a></li>
+      <li><span class="depo">scholia</span><a href="https://github.com/WDscholia/scholia/pull/2788" rel="noopener">Use shared requests.Session for connection pooling</a></li>
+      <li><span class="depo">scholia</span><a href="https://github.com/WDscholia/scholia/pull/2789" rel="noopener">Set pool_block=True to enforce connection limit</a></li>
+    </ul>
+  </div>
+
   <p class="not">
-    Wikipedia, MediaWiki ve PHP gibi üst projelerin çatalları
-    <a href="https://github.com/HakanIST?tab=repositories" rel="noopener">GitHub profilinde</a>.
+    Wikipedia, MediaWiki ve PHP depolarının çatalları bu katkılar için tutuluyor;
+    açık olanlar dahil tüm istekler
+    <a href="https://github.com/pulls?q=is%3Apr+author%3AHakanIST" rel="noopener">burada</a>.
   </p>
 </div>
 
