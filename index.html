@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HakanIST · Açık kaynak projeler</title>
+<meta name="description" content="Yükseköğretim verileri üzerine açık kaynak analiz araçları.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<style>
+  :root {
+    color-scheme: light;
+    --yuzey-0: #f6f7f9;
+    --yuzey-1: #ffffff;
+    --yuzey-2: #f0f2f5;
+    --cizgi: #dfe3e9;
+    --murekkep-1: #16202e;
+    --murekkep-2: #4a5566;
+    --murekkep-3: #7a8496;
+    --vurgu: #1f3f7a;
+    --vurgu-acik: #2a78d6;
+    --golge: 0 1px 2px rgba(16, 24, 40, .06), 0 1px 3px rgba(16, 24, 40, .04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --yuzey-0: #0f1319; --yuzey-1: #161b23; --yuzey-2: #1c222b; --cizgi: #2b333f;
+      --murekkep-1: #eef1f6; --murekkep-2: #aab3c0; --murekkep-3: #7e8794;
+      --vurgu: #6ea8f0; --vurgu-acik: #3987e5;
+      --golge: 0 1px 2px rgba(0, 0, 0, .4);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--yuzey-0); color: var(--murekkep-1);
+    font: 400 16px/1.6 "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    letter-spacing: -.005em; display: flex; flex-direction: column;
+  }
+  .kabuk { width: 100%; max-width: 760px; margin: 0 auto; padding: 72px 22px 40px; flex: 1; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .im {
+    width: 42px; height: 42px; border-radius: 11px; flex: none;
+    background: linear-gradient(140deg, var(--vurgu) 0%, var(--vurgu-acik) 100%);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18);
+  }
+  h1 { margin: 0; font-size: 22px; font-weight: 660; letter-spacing: -.02em; }
+  .alt { color: var(--murekkep-3); font-size: 14px; }
+  .giris { color: var(--murekkep-2); font-size: 15.5px; margin: 18px 0 34px; max-width: 62ch; }
+  h2 {
+    font-size: 11.5px; font-weight: 650; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--murekkep-3); margin: 0 0 12px;
+  }
+  .kart {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--yuzey-1); border: 1px solid var(--cizgi); border-radius: 12px;
+    padding: 20px 22px; box-shadow: var(--golge); margin-bottom: 12px;
+    transition: border-color .15s, transform .15s;
+  }
+  .kart:hover { border-color: var(--vurgu-acik); transform: translateY(-1px); }
+  .kart h3 { margin: 0 0 6px; font-size: 17px; font-weight: 620; letter-spacing: -.015em; }
+  .kart p { margin: 0; color: var(--murekkep-2); font-size: 14.5px; }
+  .etiketler { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .etiket {
+    font-size: 11.5px; color: var(--murekkep-3); background: var(--yuzey-2);
+    border: 1px solid var(--cizgi); border-radius: 999px; padding: 2px 10px;
+  }
+  .baglar { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; }
+  .baglar a { color: var(--vurgu-acik); text-decoration: none; font-weight: 550; }
+  .baglar a:hover { text-decoration: underline; }
+  .yakinda {
+    border-style: dashed; background: transparent; box-shadow: none; color: var(--murekkep-3);
+  }
+  .yakinda:hover { transform: none; }
+  footer {
+    border-top: 1px solid var(--cizgi); background: var(--yuzey-1);
+    padding: 18px 22px; color: var(--murekkep-3); font-size: 13px;
+  }
+  footer div { max-width: 760px; margin: 0 auto; }
+  footer a { color: var(--vurgu-acik); }
+</style>
+</head>
+<body>
+
+<div class="kabuk">
+  <header>
+    <span class="im" aria-hidden="true"></span>
+    <div>
+      <h1>HakanIST</h1>
+      <p class="alt">Açık kaynak projeler</p>
+    </div>
+  </header>
+
+  <p class="giris">
+    Yükseköğretim verileri üzerine, bağımlılıksız ve tarayıcıda çalışan açık kaynak analiz araçları.
+    Kaynak kodun tamamı GitHub'da; her araç kendi verisini ve yöntemini belgeler.
+  </p>
+
+  <h2>Projeler</h2>
+
+  <div class="kart">
+    <h3>YKS Program Analiz</h3>
+    <p>
+      2021–2026 YKS ilk yerleştirme verileriyle bölüm/program bazında üniversite karşılaştırma paneli.
+      En büyük puan ve doluluk oranına göre ilk 20 sıralaması, yıllık değişim grafikleri ve
+      takip edilen üniversitenin gerçek sırası.
+    </p>
+    <div class="etiketler">
+      <span class="etiket">128.832 kayıt</span>
+      <span class="etiket">239 üniversite</span>
+      <span class="etiket">929 program</span>
+      <span class="etiket">2021–2026</span>
+    </div>
+    <div class="baglar">
+      <a href="https://hakanist.github.io/yks-program-analiz/">Paneli aç →</a>
+      <a href="https://github.com/HakanIST/yks-program-analiz" rel="noopener">Kaynak kod</a>
+    </div>
+  </div>
+
+  <div class="kart yakinda">
+    <h3>Yeni çalışmalar</h3>
+    <p>Yükseköğretim verileri üzerine yeni analizler burada yayımlanacak.</p>
+  </div>
+</div>
+
+<footer>
+  <div>
+    MIT Lisansı · <a href="https://github.com/HakanIST" rel="noopener">github.com/HakanIST</a>
+  </div>
+</footer>
+
+</body>
+</html>
