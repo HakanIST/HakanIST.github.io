@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HakanIST · Açık kaynak projeler</title>
-<meta name="description" content="Yükseköğretim verileri üzerine açık kaynak analiz araçları.">
+<meta name="description" content="Yükseköğretim veri analizi araçları, üniversite uygulamaları ve iOS/watchOS oyunları — açık kaynak projeler.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
 <style>
@@ -67,10 +67,13 @@
   .baglar { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; }
   .baglar a { color: var(--vurgu-acik); text-decoration: none; font-weight: 550; }
   .baglar a:hover { text-decoration: underline; }
-  .yakinda {
-    border-style: dashed; background: transparent; box-shadow: none; color: var(--murekkep-3);
+  .not {
+    margin-top: 26px; font-size: 13.5px; color: var(--murekkep-3);
+    border-top: 1px solid var(--cizgi); padding-top: 16px;
   }
-  .yakinda:hover { transform: none; }
+  .not a { color: var(--vurgu-acik); }
+  h2 + .kart { margin-top: 0; }
+  h2.ikinci { margin-top: 34px; }
   footer {
     border-top: 1px solid var(--cizgi); background: var(--yuzey-1);
     padding: 18px 22px; color: var(--murekkep-3); font-size: 13px;
@@ -91,24 +94,24 @@
   </header>
 
   <p class="giris">
-    Yükseköğretim verileri üzerine, bağımlılıksız ve tarayıcıda çalışan açık kaynak analiz araçları.
-    Kaynak kodun tamamı GitHub'da; her araç kendi verisini ve yöntemini belgeler.
+    Yükseköğretim verileri üzerine analiz araçları, üniversite uygulamaları ve
+    Apple platformları için küçük oyunlar. Kaynak kodun tamamı GitHub'da.
   </p>
 
-  <h2>Projeler</h2>
+  <h2>Veri ve web</h2>
 
   <div class="kart">
     <h3>YKS Program Analiz</h3>
     <p>
       2021–2026 YKS ilk yerleştirme verileriyle bölüm/program bazında üniversite karşılaştırma paneli.
       En büyük puan ve doluluk oranına göre ilk 20 sıralaması, yıllık değişim grafikleri ve
-      takip edilen üniversitenin gerçek sırası.
+      takip edilen üniversitenin gerçek sırası. Derleme adımı ve bağımlılığı olmayan statik panel.
     </p>
     <div class="etiketler">
       <span class="etiket">128.832 kayıt</span>
       <span class="etiket">239 üniversite</span>
       <span class="etiket">929 program</span>
-      <span class="etiket">2021–2026</span>
+      <span class="etiket">Python · JavaScript</span>
     </div>
     <div class="baglar">
       <a href="https://hakanist.github.io/yks-program-analiz/">Paneli aç →</a>
@@ -116,10 +119,63 @@
     </div>
   </div>
 
-  <div class="kart yakinda">
-    <h3>Yeni çalışmalar</h3>
-    <p>Yükseköğretim verileri üzerine yeni analizler burada yayımlanacak.</p>
+  <div class="kart">
+    <h3>EmBuddy Admin</h3>
+    <p>
+      Üsküdar Üniversitesi'nin uluslararası öğrenci uygulaması EmBuddy için yönetim paneli:
+      kampüs rehberleri, etkinlikler, kampüs konumları, medya içerikleri ve öğrenci yönetimi.
+    </p>
+    <div class="etiketler">
+      <span class="etiket">Laravel 12</span>
+      <span class="etiket">Filament 5</span>
+      <span class="etiket">PHP 8.3</span>
+      <span class="etiket">Docker</span>
+    </div>
+    <div class="baglar">
+      <a href="https://github.com/HakanIST/embuddy-admin" rel="noopener">Kaynak kod →</a>
+    </div>
   </div>
+
+  <h2 class="ikinci">iOS ve watchOS</h2>
+
+  <div class="kart">
+    <h3>Uzayda Element Avı</h3>
+    <p>
+      Ortaokul seviyesine yönelik, kapı kapı bulmaca çözerek ilerleyen dikey kaydırmalı uzay oyunu.
+      Altı farklı bulmaca tipi, tamamı SwiftUI ile çizilmiş arayüz ve karakterler.
+    </p>
+    <div class="etiketler">
+      <span class="etiket">iOS 16+</span>
+      <span class="etiket">SwiftUI</span>
+      <span class="etiket">Eğitim</span>
+    </div>
+    <div class="baglar">
+      <a href="https://hakanist.github.io/UzaydaElementAvi/">Destek sayfası →</a>
+      <a href="https://github.com/HakanIST/UzaydaElementAvi" rel="noopener">Kaynak kod</a>
+    </div>
+  </div>
+
+  <div class="kart">
+    <h3>Crown Pilot</h3>
+    <p>
+      Apple Watch için sıfırdan tasarlanmış sonsuz uçuş oyunu. Yüksekliği Digital Crown ile
+      kontrol edin, yüzen adaları ve fırtına bulutlarını atlatın, altın halkalardan geçin.
+    </p>
+    <div class="etiketler">
+      <span class="etiket">watchOS 10+</span>
+      <span class="etiket">SpriteKit</span>
+      <span class="etiket">SwiftUI</span>
+      <span class="etiket">MIT</span>
+    </div>
+    <div class="baglar">
+      <a href="https://github.com/HakanIST/CrownPilot" rel="noopener">Kaynak kod →</a>
+    </div>
+  </div>
+
+  <p class="not">
+    Wikipedia, MediaWiki ve PHP gibi üst projelerin çatalları
+    <a href="https://github.com/HakanIST?tab=repositories" rel="noopener">GitHub profilinde</a>.
+  </p>
 </div>
 
 <footer>
