@@ -26,6 +26,12 @@ eklemek yeterlidir.
 - [Crown Pilot](https://github.com/HakanIST/CrownPilot) — Apple Watch için
   SpriteKit ile yazılmış sonsuz uçuş oyunu
 
+## Sunumlar
+
+- [Proxy Policies and the Editors We Never Hear From](https://hakanist.github.io/sunumlar/proxy-policies-and-the-editors-we-never-hear-from.pdf)
+  — Language Diversity Conference 2026, Akra (Gana), 4 Ekim 2026. Wikipedia'nın açık
+  proxy politikasını dil eşitliği açısından ele alan konuşmanın slaytları
+
 ## Yerelde çalıştırma
 
 ```bash
